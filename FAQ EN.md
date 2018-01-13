@@ -1,6 +1,6 @@
-# <p align="center">FAQ</p>
+# FAQ
 
-### [EN | [RU](FAQ_RU.md)]
+### [EN | [[RU|FAQ RU]]]
 ***
 **Q:** Does this port support mods?<br/>
 **A:** Maybe. You can try to put the mod files in
