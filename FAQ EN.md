@@ -1,5 +1,3 @@
-# FAQ
-
 ### [EN | [[RU|FAQ RU]]]
 ***
 **Q:** Does this port support mods?<br/>
